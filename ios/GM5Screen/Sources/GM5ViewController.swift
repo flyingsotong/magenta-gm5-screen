@@ -200,7 +200,9 @@ final class GM5ViewController: UIViewController, WKNavigationDelegate {
                   let scheme = url.scheme?.lowercased(),
                   scheme == "http" || scheme == "https",
                   url.host != nil else {
-                self?.presentInvalidURLError()
+                DispatchQueue.main.async {
+                    self?.presentInvalidURLError()
+                }
                 return
             }
             UserDefaults.standard.set(url.absoluteString, forKey: self.defaultsKey)
@@ -217,7 +219,9 @@ final class GM5ViewController: UIViewController, WKNavigationDelegate {
             preferredStyle: .alert
         )
         alert.addAction(UIAlertAction(title: "OK", style: .default) { [weak self] _ in
-            self?.presentBridgeSettings()
+            DispatchQueue.main.async {
+                self?.presentBridgeSettings()
+            }
         })
         present(alert, animated: true)
     }
