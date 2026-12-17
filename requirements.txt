@@ -1,0 +1,3 @@
+# The live bridge is for Windows + Microsoft Flight Simulator.
+# The web UI and --sim mode need only the Python standard library.
+SimConnect==0.4.26; sys_platform == "win32"

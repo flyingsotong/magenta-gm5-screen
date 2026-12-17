@@ -1,0 +1,38 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python-version: ["3.10", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Python syntax
+        run: python -m py_compile bridge.py scripts/check_inline_js.py tests/test_bridge.py
+
+      - name: Bridge tests (simulated)
+        run: python -m unittest discover -s tests -v
+
+      - uses: actions/setup-node@v4
+        if: matrix.python-version == '3.13'
+        with:
+          node-version: "22"
+
+      - name: Inline JavaScript syntax
+        if: matrix.python-version == '3.13'
+        run: python scripts/check_inline_js.py

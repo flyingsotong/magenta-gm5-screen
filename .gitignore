@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# macOS / Windows
+.DS_Store
+Thumbs.db
+
+# Xcode and build output
+DerivedData/
+build/
+*.xcuserstate
+xcuserdata/
+ios/GM5Screen/Info.plist
+ios/GM5Screen/GM5Screen.xcodeproj/
+
+# Signing material and installable builds
+*.ipa
+*.mobileprovision
+*.p12
+*.cer
+
+# Private reference material (never part of the public repo)
+research/
+*.pdf
+
+# Local configuration
+.env

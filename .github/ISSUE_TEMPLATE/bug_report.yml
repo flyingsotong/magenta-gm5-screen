@@ -1,0 +1,54 @@
+name: Bug report
+description: Report a reproducible problem with the bridge, display, or native wrapper
+title: "[Bug] "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks for reporting. Please include enough detail for someone else to reproduce the problem. Never post signing keys, device identifiers, or private network details."
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Run ...
+        2. Open ...
+        3. Tap ...
+    validations:
+      required: true
+  - type: input
+    id: msfs
+    attributes:
+      label: MSFS version and aircraft
+      placeholder: "MSFS 2024 / Cessna 172"
+  - type: input
+    id: python
+    attributes:
+      label: Python version and OS
+      placeholder: "Python 3.13 on Windows 11"
+  - type: input
+    id: device
+    attributes:
+      label: iPad or browser
+      placeholder: "iPad mini 6 / Safari 26, or Chrome on Windows"
+  - type: dropdown
+    id: sim-mode
+    attributes:
+      label: Does it happen in --sim mode?
+      options:
+        - Not tried
+        - Yes
+        - No
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or other evidence
+      description: Bridge output, browser console messages, or a screenshot. Remove personal data first.
