@@ -9,7 +9,7 @@ signing. The browser version works without this wrapper.
 
 ## Requirements
 
-- macOS with Xcode (tested with Xcode 27 on macOS 27)
+- macOS with Xcode 27 or later (developed against Xcode 27 on macOS 27)
 - [XcodeGen](https://github.com/yonaskolb/XcodeGen)
 - An Apple developer team for signing. A free Personal Team works, but its
   builds expire after seven days
