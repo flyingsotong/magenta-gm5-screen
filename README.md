@@ -6,7 +6,7 @@ live SimConnect data and streams it over the local network to the canvas-based
 display. There is no add-on to install inside MSFS, and the display works across
 aircraft.
 
-![Magenta GM5 Screen: a G5-style PFD and HSI for Microsoft Flight Simulator on an iPad mini](docs/images/og.png)
+![Magenta Debrief GM5 Screen: a G5-style PFD and HSI for Microsoft Flight Simulator on an iPad mini](docs/images/og-debrief.png)
 
 > **Unofficial project.** Magenta GM5 Screen is not affiliated with, endorsed
 > by, or sponsored by Garmin Ltd. or Microsoft Corporation. It is not a
