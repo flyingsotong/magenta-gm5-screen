@@ -6,7 +6,7 @@ live SimConnect data and streams it over the local network to the canvas-based
 display. There is no add-on to install inside MSFS, and the display works across
 aircraft.
 
-![GM5 Screen PFD and HSI on an iPad](docs/images/screenshot.png)
+![Magenta GM5 Screen: a G5-style PFD and HSI for Microsoft Flight Simulator on an iPad mini](docs/images/og.png)
 
 > **Unofficial project.** Magenta GM5 Screen is not affiliated with, endorsed
 > by, or sponsored by Garmin Ltd. or Microsoft Corporation. It is not a
@@ -24,6 +24,18 @@ aircraft.
 - No internet connection, telemetry, or account
 - Optional native iPad wrapper for a true full-screen, no-status-bar display
 - A built-in `--sim` mode for development without MSFS
+
+## Screenshots
+
+| Two-up flight display | Partial-panel failure drill |
+|:---:|:---:|
+| [![Two-up PFD and HSI on an iPad](docs/images/screenshot.png)](docs/images/screenshot.png) | [![IAS failure and attitude failure with the remaining instruments live](docs/images/partial-panel.png)](docs/images/partial-panel.png) |
+
+| PFD | HSI | Bottom menu |
+|:---:|:---:|:---:|
+| [![PFD close-up](docs/images/pfd.png)](docs/images/pfd.png) | [![HSI close-up](docs/images/hsi.png)](docs/images/hsi.png) | [![PFD with the G5-style four-tile bottom menu open](docs/images/pfd-menu.png)](docs/images/pfd-menu.png) |
+
+Tap a screenshot to open the full-size image.
 
 ## Requirements
 

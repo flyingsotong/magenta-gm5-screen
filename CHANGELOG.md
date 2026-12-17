@@ -3,6 +3,11 @@
 All notable changes to Magenta GM5 Screen are recorded here. The project uses
 [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+- Add the product banner, close-up screenshots, a partial-panel example, and a
+  README screenshot gallery
+
 ## [1.0.0] - 2026-12-17
 
 First public release.
