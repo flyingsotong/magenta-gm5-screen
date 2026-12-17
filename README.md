@@ -170,3 +170,10 @@ is already public.
 The visual layout is based on the Garmin G5 Pilot's Guide for Certified
 Aircraft, document 190-01112-12 Rev L. The Garmin manual and its figures are not
 part of this repository.
+
+## Contact
+
+Questions, feedback, and bug reports are welcome.
+
+- Website: [magentadebrief.com](https://magentadebrief.com)
+- Email: [alan@magentadebrief.com](mailto:alan@magentadebrief.com)

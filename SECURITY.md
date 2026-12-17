@@ -18,9 +18,9 @@ simulator state. Anyone who can reach the port can send them.
 
 ## Reporting a vulnerability
 
-Once the repository is public, report security problems through GitHub's
-private vulnerability reporting for the repository. Do not open a public issue
-for an exploitable problem.
+Report security problems privately by email to
+[alan@magentadebrief.com](mailto:alan@magentadebrief.com) with "GM5 security" in
+the subject. Do not open a public issue for an exploitable problem.
 
 Include the affected commit, steps to reproduce, and the impact. The project has
 no bug bounty.

@@ -7,6 +7,7 @@ All notable changes to Magenta GM5 Screen are recorded here. The project uses
 
 - Use the Magenta Debrief artwork as the README banner, and add close-up
   screenshots, a partial-panel example, and a README screenshot gallery
+- Add the project website and contact email to the README and security guide
 
 ## [1.0.0] - 2026-12-17
 
