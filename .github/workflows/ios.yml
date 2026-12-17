@@ -1,0 +1,25 @@
+name: iOS wrapper
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install XcodeGen
+        run: brew install xcodegen
+
+      - name: Generate Xcode project
+        working-directory: ios/GM5Screen
+        run: xcodegen generate
+
+      - name: Build unsigned app
+        working-directory: ios/GM5Screen
+        run: xcodebuild -project GM5Screen.xcodeproj -scheme GM5Screen -configuration Debug -destination 'generic/platform=iOS' CODE_SIGNING_ALLOWED=NO build

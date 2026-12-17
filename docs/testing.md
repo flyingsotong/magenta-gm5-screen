@@ -21,7 +21,9 @@ the bridge on a free loopback port and check:
 The JavaScript check extracts the inline `<script>` from `index.html` and runs
 `node --check`.
 
-GitHub Actions runs these on Ubuntu and Windows with Python 3.13 and Node 22.
+GitHub Actions runs these on Ubuntu and Windows with Python 3.10 and 3.13 and
+Node 22. A separate macOS job installs XcodeGen, generates the wrapper project,
+and compiles it unsigned.
 
 ## Manual MSFS checklist
 

@@ -113,7 +113,8 @@ python scripts/check_inline_js.py
 The automated tests start the bridge in simulated mode, check the page and
 assets, read the SSE stream, and send control events. They need only Python, with
 Node.js for the JavaScript syntax check. GitHub Actions runs them on Ubuntu and
-Windows. See [docs/testing.md](docs/testing.md) for the manual MSFS checklist.
+Windows, and a macOS job compiles the iOS wrapper unsigned. See
+[docs/testing.md](docs/testing.md) for the manual MSFS checklist.
 
 ## Project layout
 
