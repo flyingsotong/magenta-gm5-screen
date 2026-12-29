@@ -12,6 +12,8 @@ aircraft.
 > by, or sponsored by Garmin Ltd. or Microsoft Corporation. It is not a
 > certified flight instrument and must not be used in an actual aircraft.
 
+[Send feedback](https://magentadebrief.com/feedback/?app=gm5-screen) · [Tip jar](https://magentadebrief.com/donate/)
+
 ## Features
 
 - A 320 x 240 logical PFD and HSI stacked in portrait, scaled for an 8.3-inch
@@ -171,9 +173,29 @@ The visual layout is based on the Garmin G5 Pilot's Guide for Certified
 Aircraft, document 190-01112-12 Rev L. The Garmin manual and its figures are not
 part of this repository.
 
-## Contact
+## Feedback
 
-Questions, feedback, and bug reports are welcome.
+If something breaks, or you wish it worked another way, tell me. The [feedback form](https://magentadebrief.com/feedback/?app=gm5-screen) comes straight to my inbox. You can also [open an issue](https://github.com/flyingsotong/magenta-gm5-screen/issues) or email [alan@magentadebrief.com](mailto:alan@magentadebrief.com).
 
-- Website: [magentadebrief.com](https://magentadebrief.com)
-- Email: [alan@magentadebrief.com](mailto:alan@magentadebrief.com)
+## Supporting this
+
+I don’t charge for this tool. If it saved you some time at the sim, you can leave a tip at [magentadebrief.com/donate](https://magentadebrief.com/donate/). It’s one-off, there’s no account, and the tool works the same whether you do or not.
+
+## About
+
+I’m Alan Soon. I’m a recreational pilot and I run [Magenta Debrief](https://magentadebrief.com/about/), where I write about learning to fly in Asia-Pacific and the sim gear I test. I build these tools for my own sim and give them away.
+
+Magenta isn’t a flight school or an aircraft shop, and reviews aren’t sponsored. There are more free tools on the [Magenta tools page](https://magentadebrief.com/tools/).
+
+---
+
+<p align="center">
+  <a href="https://magentadebrief.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="docs/magenta-lockup-dark.png">
+      <img src="docs/magenta-lockup-light.png" alt="Magenta Debrief" width="200">
+    </picture>
+  </a>
+</p>
+
+The Magenta Debrief name and logo are trademarks of Magenta Debrief and are not covered by the project’s license.
